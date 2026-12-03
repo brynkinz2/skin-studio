@@ -9,7 +9,7 @@ I'm planning to use React, Firebase Hosting, Firestore, Firebase Auth, and Cloud
 ![Project backend design](erd.png)
 
 
-
+  
 
 ##Project Log
 | Date | What | Hours |
