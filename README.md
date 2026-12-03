@@ -11,7 +11,7 @@ I'm planning to use React, Firebase Hosting, Firestore, Firebase Auth, and Cloud
 
   
 
-##Project Log
+## Project Log
 | Date | What | Hours |
 |------|------|------:|
 | 11/14 | Worked on initial designs | 1 |
