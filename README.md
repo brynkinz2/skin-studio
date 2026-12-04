@@ -9,11 +9,16 @@ I'm planning to use React, Firebase Hosting, Firestore, Firebase Auth, and Cloud
 ![Project backend design](erd.png)
 
 
-  
+## Learning Log
+*Firebase*
+One really cool aspect of Firebase that I knew a little bit about but got to dive into deeper with the set up is emulators. Emulators allow you to get more robust testing 
+because you can test directly with fake data. Though I had used firebase emulators in testing before, I didn't really understand what difference it makes in a development stage. However, for this project, I will be able to create fake data for different things, including users, scheduled appointments, and blocked out time. That means that as I update and make changes, I can ensure those changes will work properly without having to deploy every time. Though the emulators reset every time you turn them off, populating scripts make it really easy to restart emulators and get right to work.
 
 ## Project Log
 | Date | What | Hours |
 |------|------|------:|
 | 11/14 | Worked on initial designs | 1 |
-| 12/29 | Finalize ERD | 1 |
-| **Total** | | **1** |
+| 11/29 | Finalize ERD | 1 |
+| 12/2 | Setup firebase | 1.5 |
+| 12/3 | Start magic link | 1 |
+| **Total** | | **4.5** |
