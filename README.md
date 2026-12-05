@@ -10,9 +10,12 @@ I'm planning to use React, Firebase Hosting, Firestore, Firebase Auth, and Cloud
 
 
 ## Learning Log
-*Firebase*
+**Firebase**  
 One really cool aspect of Firebase that I knew a little bit about but got to dive into deeper with the set up is emulators. Emulators allow you to get more robust testing 
 because you can test directly with fake data. Though I had used firebase emulators in testing before, I didn't really understand what difference it makes in a development stage. However, for this project, I will be able to create fake data for different things, including users, scheduled appointments, and blocked out time. That means that as I update and make changes, I can ensure those changes will work properly without having to deploy every time. Though the emulators reset every time you turn them off, populating scripts make it really easy to restart emulators and get right to work.
+
+**Payment Plans**  
+I originally wanted to us auth codes for my login method, but Firebase would require doing a pay as you go plan. So, for now, we will use a personal magic link type of login. We may change it later in the project as time allows.
 
 ## Project Log
 | Date | What | Hours |
