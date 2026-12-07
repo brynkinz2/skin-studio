@@ -19,6 +19,7 @@ const seedUsers = [
   {
     uid: "seed-admin",
     email: process.env.SEED_ADMIN_EMAIL || "admin@example.com",
+    name: "Baylee Tew",
     role: "admin",
   },
   {
@@ -28,18 +29,25 @@ const seedUsers = [
   },
 ];
 
-async function seedUser({ uid, email, role }) {
+async function seedUser({ uid, email, name, role }) {
+  const authProfile = {
+    email,
+    emailVerified: true,
+    ...(name ? { displayName: name } : {}),
+  };
+
   try {
-    await auth.updateUser(uid, { email, emailVerified: true });
+    await auth.updateUser(uid, authProfile);
   } catch (error) {
     if (error.code !== "auth/user-not-found") throw error;
-    await auth.createUser({ uid, email, emailVerified: true });
+    await auth.createUser({ uid, ...authProfile });
   }
 
   await db.collection("users").doc(uid).set(
     {
       email,
       role,
+      ...(name ? { name } : {}),
       updatedAt: FieldValue.serverTimestamp(),
     },
     { merge: true },
