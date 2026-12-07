@@ -6,29 +6,36 @@ import { db } from "./firebase";
 
 export default function ProtectedRoute({ children, requiredRole }) {
   const { user, loading } = useAuth();
-  const [role, setRole] = useState(null);
-  const [roleLoading, setRoleLoading] = useState(Boolean(requiredRole));
-  const [roleError, setRoleError] = useState(false);
+  const [roleCheck, setRoleCheck] = useState({
+    uid: null,
+    role: null,
+    loading: false,
+    error: false,
+  });
 
   useEffect(() => {
     if (!user || !requiredRole) {
-      setRoleLoading(false);
       return;
     }
 
     let active = true;
-    setRoleLoading(true);
-    setRoleError(false);
+    setRoleCheck({ uid: user.uid, role: null, loading: true, error: false });
 
     getDoc(doc(db, "users", user.uid))
       .then((userSnapshot) => {
-        if (active) setRole(userSnapshot.exists() ? userSnapshot.data().role : null);
+        if (active) {
+          setRoleCheck({
+            uid: user.uid,
+            role: userSnapshot.exists() ? userSnapshot.data().role : null,
+            loading: false,
+            error: false,
+          });
+        }
       })
       .catch(() => {
-        if (active) setRoleError(true);
-      })
-      .finally(() => {
-        if (active) setRoleLoading(false);
+        if (active) {
+          setRoleCheck({ uid: user.uid, role: null, loading: false, error: true });
+        }
       });
 
     return () => {
@@ -48,15 +55,17 @@ export default function ProtectedRoute({ children, requiredRole }) {
     return <Navigate to="/login" replace />;
   }
 
-  if (requiredRole && roleLoading) {
+  const roleIsCurrent = roleCheck.uid === user.uid;
+
+  if (requiredRole && (!roleIsCurrent || roleCheck.loading)) {
     return <main><p role="status">Checking access…</p></main>;
   }
 
-  if (requiredRole && roleError) {
+  if (requiredRole && roleCheck.error) {
     return <main><p role="alert">Could not verify your account role. Try again later.</p></main>;
   }
 
-  if (requiredRole && role !== requiredRole) {
+  if (requiredRole && roleCheck.role !== requiredRole) {
     return <Navigate to="/dashboard" replace />;
   }
 
