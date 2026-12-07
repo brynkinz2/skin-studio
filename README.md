@@ -17,6 +17,7 @@ because you can test directly with fake data. Though I had used firebase emulato
 **Payment Plans**  
 I originally wanted to us auth codes for my login method, but Firebase would require doing a pay as you go plan. So, for now, we will use a personal magic link type of login. We may change it later in the project as time allows.
 
+
 ## Project Log
 | Date | What | Hours |
 |------|------|------:|
@@ -24,4 +25,9 @@ I originally wanted to us auth codes for my login method, but Firebase would req
 | 11/29 | Finalize ERD | 1 |
 | 12/2 | Setup firebase | 1.5 |
 | 12/3 | Start magic link | 1 |
-| **Total** | | **4.5** |
+| 12/4 | Research Emulators | 1 | 
+| 12/4 | Get Emulators and Seed script set up | 2 | 
+| 12/5 | I broke it by deleting the wrong files, fix time | 1 |
+| 12/5 | Basic UI, make it work with business logic  | 3 | 
+| 12/7 | Run through it a few times, practice for presentation | 1 |
+| **Total** | | **12.5** |
