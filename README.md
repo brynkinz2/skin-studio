@@ -15,8 +15,7 @@ One really cool aspect of Firebase that I knew a little bit about but got to div
 because you can test directly with fake data. Though I had used firebase emulators in testing before, I didn't really understand what difference it makes in a development stage. However, for this project, I will be able to create fake data for different things, including users, scheduled appointments, and blocked out time. That means that as I update and make changes, I can ensure those changes will work properly without having to deploy every time. Though the emulators reset every time you turn them off, populating scripts make it really easy to restart emulators and get right to work.
 
 **Payment Plans**  
-I originally wanted to us auth codes for my login method, but Firebase would require doing a pay as you go plan. So, for now, we will use a personal magic link type of login. We may change it later in the project as time allows.
-
+I originally decided to do the free plan, just because I'm cheap, but upon further research, and desire for more features, I decided to go with the pay-as-you-go plan. It still includes everything that comes for free, but charges once you get to a certain amount of requests and such. Because Baylee is a solo esthetician, she won't have nearly enough traffic to owe a lot of money, and if she does, that means she will have money to pay for it. :) Firebase actually includes an incredible amount of features for free.
 
 ## Project Log
 | Date | What | Hours |
