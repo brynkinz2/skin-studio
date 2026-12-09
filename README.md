@@ -1,5 +1,5 @@
 # skin-studio
-CS 452 Final Project, Baylee's booking website  
+####CS 452 Final Project, Baylee's booking website  
 I'm building a booking website for my sister's esthetician business. She currently handles scheduling by text, and clients can fall off before they ever book. Clients log in with a magic link (no password), pick a service and a time, and get a confirmation email with instructions for sending a deposit. She sees every appointment on a calendar, confirms bookings once the deposit arrives, and adds notes and progress photos after each visit. Clients can look back at their past appointments to see what she recommended and how their skin has progressed.
 
 I'm interested in this project because it's a real business with a real user, and I'll get feedback from her as I build. I'm also excited to design the database myself and work through the trickier parts, like preventing double-booking and keeping client photos private.
@@ -10,12 +10,28 @@ I'm planning to use React, Firebase Hosting, Firestore, Firebase Auth, and Cloud
 
 
 ## Learning Log
-**Firebase**  
+**Emulators**  
 One really cool aspect of Firebase that I knew a little bit about but got to dive into deeper with the set up is emulators. Emulators allow you to get more robust testing 
 because you can test directly with fake data. Though I had used firebase emulators in testing before, I didn't really understand what difference it makes in a development stage. However, for this project, I will be able to create fake data for different things, including users, scheduled appointments, and blocked out time. That means that as I update and make changes, I can ensure those changes will work properly without having to deploy every time. Though the emulators reset every time you turn them off, populating scripts make it really easy to restart emulators and get right to work.
 
 **Payment Plans**  
 I originally decided to do the free plan, just because I'm cheap, but upon further research, and desire for more features, I decided to go with the pay-as-you-go plan. It still includes everything that comes for free, but charges once you get to a certain amount of requests and such. Because Baylee is a solo esthetician, she won't have nearly enough traffic to owe a lot of money, and if she does, that means she will have money to pay for it. :) Firebase actually includes an incredible amount of features for free.
+
+**Firebase Rules**
+This is another cool aspect of Firebase I got to learn about. It basically solves the issue of worrying about who can see what data and allows you to centralize that information. It uses the Auth roles and compares against what is a user is *trying* to do, and ensures that they are allowed to do that before it is executed. You can set rules for reading and writing data like this:
+```json
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /services/{serviceId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+  }
+}
+```
 
 ## Project Log
 | Date | What | Hours |
@@ -29,4 +45,7 @@ I originally decided to do the free plan, just because I'm cheap, but upon furth
 | 12/5 | I broke it by deleting the wrong files, fix time | 1 |
 | 12/5 | Basic UI, make it work with business logic  | 3 | 
 | 12/7 | Run through it a few times, practice for presentation | 1 |
-| **Total** | | **12.5** |
+| 12/7 | Start connecting the frontend to the back | 1.5 |
+| 12/8 | Learn about Firebase Rules | 1 |
+| 12/8 | Implement Firebase Rules and finish connecting to backend | 2 |
+| **Total** | | **17** |
