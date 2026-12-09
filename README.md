@@ -1,5 +1,5 @@
 # skin-studio
-####CS 452 Final Project, Baylee's booking website  
+#### CS 452 Final Project, Baylee's booking website  
 I'm building a booking website for my sister's esthetician business. She currently handles scheduling by text, and clients can fall off before they ever book. Clients log in with a magic link (no password), pick a service and a time, and get a confirmation email with instructions for sending a deposit. She sees every appointment on a calendar, confirms bookings once the deposit arrives, and adds notes and progress photos after each visit. Clients can look back at their past appointments to see what she recommended and how their skin has progressed.
 
 I'm interested in this project because it's a real business with a real user, and I'll get feedback from her as I build. I'm also excited to design the database myself and work through the trickier parts, like preventing double-booking and keeping client photos private.
@@ -19,7 +19,7 @@ I originally decided to do the free plan, just because I'm cheap, but upon furth
 
 **Firebase Rules**
 This is another cool aspect of Firebase I got to learn about. It basically solves the issue of worrying about who can see what data and allows you to centralize that information. It uses the Auth roles and compares against what is a user is *trying* to do, and ensures that they are allowed to do that before it is executed. You can set rules for reading and writing data like this:
-```json
+```rules
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -32,6 +32,7 @@ service cloud.firestore {
   }
 }
 ```
+This does count as a document read cost for every time it checks the users role, so it can create more costs, but for this small-scale project it won't affect us. However, even with the costs, the tradeoffs may be worth it to some teams. It may be very beneficial to some teams to have that code centralized in one file and not have to create functions for every read or write. Either way, it's still a really cool option to know about.
 
 ## Project Log
 | Date | What | Hours |
