@@ -53,4 +53,6 @@ Something that was brought to my attention as I was using AI for some changes in
 | 12/8 | Learn about Firebase Rules | 1 |
 | 12/8 | Implement Firebase Rules and finish connecting to backend | 2 |
 | 12/9 | Make a logo and deploy (for favicon) | 1 |
-| **Total** | | **18** |
+| 12/9 | Collaborate with Chloe | 1 |
+| 12/9 | Make a new page for Baylee to update services offered | 2 |
+| **Total** | | **20** |
