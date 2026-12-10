@@ -34,6 +34,9 @@ service cloud.firestore {
 ```
 This does count as a document read cost for every time it checks the users role, so it can create more costs, but for this small-scale project it won't affect us. However, even with the costs, the tradeoffs may be worth it to some teams. It may be very beneficial to some teams to have that code centralized in one file and not have to create functions for every read or write. Either way, it's still a really cool option to know about.
 
+**Old Data**
+Something that was brought to my attention as I was using AI for some changes in my website was that when you make changes in the database, you have to pay attention to how it will affect old data. In my case, I decided to add the ability for Baylee to update what services she offers, since she will always be learning and growing. If I was doing this myself, I probably would have just decided to delete a service from the database if I was no longer offering it. Claude helped me see that in doing that, I would be interfering with old appointments and being able to see them on a users history. 
+
 ## Project Log
 | Date | What | Hours |
 |------|------|------:|
@@ -49,4 +52,5 @@ This does count as a document read cost for every time it checks the users role,
 | 12/7 | Start connecting the frontend to the back | 1.5 |
 | 12/8 | Learn about Firebase Rules | 1 |
 | 12/8 | Implement Firebase Rules and finish connecting to backend | 2 |
-| **Total** | | **17** |
+| 12/9 | Make a logo and deploy (for favicon) | 1 |
+| **Total** | | **18** |
