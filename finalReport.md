@@ -2,6 +2,8 @@
 This project is a website for my sister to use in her solo esthetician business. It allows clients to book appointments and see previous appointment history and allows Baylee to see her upcoming 
 appointments, leave recommendations for clients, and manage her personal page.
 
+![](BSS.png)
+
 ### Updates to the plan
 As I went through this project, some changes were made to my original backend design. 
 Orignal Design
