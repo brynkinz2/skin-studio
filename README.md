@@ -41,6 +41,7 @@ Something that was brought to my attention as I was using AI for some changes in
 | Date | What | Hours |
 |------|------|------:|
 | 11/14 | Worked on initial designs | 1 |
+| 11/24 | Class Collaboration time | 1.5 |
 | 11/29 | Finalize ERD | 1 |
 | 12/2 | Setup firebase | 1.5 |
 | 12/3 | Start magic link | 1 |
@@ -49,10 +50,11 @@ Something that was brought to my attention as I was using AI for some changes in
 | 12/5 | I broke it by deleting the wrong files, fix time | 1 |
 | 12/5 | Basic UI, make it work with business logic  | 3 | 
 | 12/7 | Run through it a few times, practice for presentation | 1 |
+| 12/7 | Class Collaboration time | 1.5 |
 | 12/7 | Start connecting the frontend to the back | 1.5 |
 | 12/8 | Learn about Firebase Rules | 1 |
 | 12/8 | Implement Firebase Rules and finish connecting to backend | 2 |
 | 12/9 | Make a logo and deploy (for favicon) | 1 |
 | 12/9 | Collaborate with Chloe | 1 |
 | 12/9 | Make a new page for Baylee to update services offered | 2 |
-| **Total** | | **20** |
+| **Total** | | **23** |
